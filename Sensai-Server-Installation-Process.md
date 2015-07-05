@@ -12,7 +12,7 @@ Create linux login for user "pentaho". Setup whatever we normally do for system 
 
 Create directory ~pentaho/server and download and expand the three pentaho release files we are interested in (the version numbers may change over time):
 
-NOTE: The instructions list the paid-for versions of these files - We need to ignore those: 
+NOTE: The instructions list the paid-for installation files - We need to **ignore** all of these: 
 
 1. BA Server: biserver-ee-5.0.0-dist.zip.
 1. Dashboard Designer Plugin: pdd-plugin-ee-5.0.0-dist.zip.

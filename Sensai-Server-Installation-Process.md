@@ -46,7 +46,25 @@ Please expand these files into the **~pentaho/server** directory
 
 ### Initialize Repository
 
-Setup MySql database. Create the three accounts required by Pentaho. Ensure they have the required capabilities.
+Setup MySql database. Create the three accounts required by Pentaho. Ensure they have the required capabilities:
+
+`pentaho% mysql -u root -p`  
+`password: <mysql root password>`  
+ (mysql root may initially be empty but we should set it to something more secure)
+
+Paste in the following, or make a script file for it:
+
+`use mysql;`  
+`grant all privileges on *.* to hibuser;`  
+`grant all privileges on *.* to pentaho_user;`  
+`grant all privileges on *.* to pentaho_admin;`  
+`set password for 'hibuser'@'localhost' = PASSWORD('17bananas');`  
+`set password for 'pentaho_user'@'localhost' = PASSWORD('17bananas');`  
+`set password for 'pentaho_admin'@'localhost' = PASSWORD('17bananas');`  
+`flush privileges;`  
+`exit`  
+
+
 
 I have used the password "17bananas" on all pentaho related accounts.
 

@@ -42,6 +42,8 @@ These files are available at the time this is written at:
 The sample data zip contains the initial contents of the pentaho database.
 The j2ee-deployments (biserver) is the main thing we are interested in.
 
+Please expand these files into the **~pentaho/server** directory
+
 ### Initialize Repository
 
 Setup MySql database. Create the three accounts required by Pentaho. Ensure they have the required capabilities.

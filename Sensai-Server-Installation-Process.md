@@ -64,7 +64,7 @@ Paste in the following, or make a script file for it:
 `flush privileges;`  
 `exit`  
 
-
+The restriction to @'localhost' above was not done on Colossus. I don't yet know if that restriction works. If it does, then it improves security a bit so we should use the restriction unless we get in trouble.
 
 I have used the password "17bananas" on all pentaho related accounts.
 

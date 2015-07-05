@@ -33,7 +33,13 @@ Instead we need the free "community" versions:
 
 Note that "manual" here refers to "manual install" rather than any documentation. :-)
 
-The sanple data zip contains the initial contents of the pentaho database.
+These files are available at the time this is written at:
+
+1. Sample solutions http://downloads.sourceforge.net/pentaho/pentaho_solutions-1.6.0.GA.863.zip
+1. Sample data http://downloads.sourceforge.net/pentaho/pentaho_sample_data-1.6.0.GA.863.zip
+1. J2EE Deployments http://downloads.sourceforge.net/pentaho/pentaho_j2ee_deployments-1.6.0.GA.863-a.zip
+
+The sample data zip contains the initial contents of the pentaho database.
 The biserver is the main thing we are interested in.
 
 ### Initialize Repository

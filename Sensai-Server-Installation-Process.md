@@ -1,4 +1,4 @@
-### Installing pentaho server on a CDE server
+## Installing pentaho server on a CDE server
 
 We mostly follow the instructions for MySQL at http://infocenter.pentaho.com/help/index.jsp
 

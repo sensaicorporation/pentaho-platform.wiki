@@ -67,6 +67,9 @@ On the other hand, if the pentaho release files in the data directory change the
 Do the "Download and Install H2 JDBC Drivers" step.
 Nothing else below that step matters for us. Instead, we need to configure Glassfish in the Glassfish Admin panel and in the project panel.
 
+There may well be better options than placing the file in the NetBeans/../config/lib/ directory.
+We could, for instance include it in the deployed cde.war file. I'll explore this later, but for now I follow their instructions. There are wacky differences between what's installed in the lib dir and what's in the war file, mostly related to web server security. Feel free to explore these issues and then update this doc.
+
 ## Other required changes
 
 ### NetBeans Project settings changes

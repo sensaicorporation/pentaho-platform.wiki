@@ -56,9 +56,9 @@ MySql root account password is the same as the server root password on Colossus 
 
 There are three files in the pentaho/sensai directory on Colossus. These should be part of the automatic pentaho deployment. We need to source them to our mysql database, something like
 
-pentaho% cd ~/sensai
-pentaho% mysql -u root -p < *.sql
-password: <mysql root password>
+`pentaho% cd ~/sensai`  
+`pentaho% mysql -u root -p < *.sql`  
+`password: <mysql root password>`  
 
 ### Glassfish Setup Modifications
 

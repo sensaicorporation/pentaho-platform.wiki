@@ -4,7 +4,11 @@ We mostly follow the instructions for MySQL at http://infocenter.pentaho.com/hel
 
 The above instructions are for the paid-for pentaho that comes with an installation wizard which we haven't paid for, so we have to do these thigns by hand. We also want to use MySql instead of the pentaho-supplied postgres (this shouldn't matter, and we don't get the wizard-based postgres install either).
 
-So we ignore the wizard-based alternatives and start at the section "Install with your own BA Repository". It has subsections, discussed below:
+So we ignore the wizard-based alternatives and start at the section "Install with your own BA Repository". It has subsections, discussed below in matching paragraphs.
+
+Additional (but slightly older) install instructions for using pentaho with GlassFish is available at http://wiki.pentaho.com/display/ServerDoc1x/Pentaho+Glassfish+Deployment
+
+If you use any information from there, please add that information to this page.
 
 ### Prepare Environment
 

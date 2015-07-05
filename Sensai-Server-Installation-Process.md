@@ -1,8 +1,32 @@
 We mostly follow the instructions for MySQL at http://infocenter.pentaho.com/help/index.jsp
 
-See the section "Install with your own BA Repository"
+These instructions are for the paid-for pentaho that comes with an installation wizard which we haven't paid for, so we have to do these thigns by hand. We also want to use MySql instead of the pentaho-supplied postgres (this shouldn't matter, and we don't get the wizard-based postgres install either).
+
+So we ignore the wizard-based alternatives and start at the section "Install with your own BA Repository". It has subsections, discussed below:
 
 * Prepare Environment
+
+Create linux login for user "pentaho". Setup whatever we normally do for system accounts.
+
+Create directory ~pentaho/server and download and expand the three pentaho release files we are interested in (the version numbers may change over time):
+
+NOTE: The instructions list the paid-for versions of these files - We need to ignore those: 
+
+1. BA Server: biserver-ee-5.0.0-dist.zip.
+1. Dashboard Designer Plugin: pdd-plugin-ee-5.0.0-dist.zip.
+1. Geo Plugin: pentaho-geo-5.0.0-dist.zip.
+1. Interactive Reporting Plugin:pir-plugin-ee-5.0.0-dist.zip.
+1. Mobile Plugin: pentaho-mobile-plugin-5.0.0-dist.zip.
+1. Pentaho Analyzer Pluginpaz-ee-5.0.0-dist.zip.
+
+Instead we need the free versions:
+
+1. pentaho_solutions-1.6.0.GA.863.zip
+1. pentaho_sample_data-1.6.0.GA.863.zip
+1. biserver-manual-ce-5.4.0.1-130.zip
+
+
+* Initialize Repository
 
 Setup MySql database. Create the three accounts required by Pentaho. Ensure they have the required capabilities.
 
@@ -10,15 +34,13 @@ I have used the password "17bananas" on all pentaho related accounts.
 
 MySql root account password is the same as the server root password on Colossus but we may want to pick a different password on our cloud servers.
 
-* Initialize Repository
+* Configure Repository
 
 There are three files in the pentaho/sensai directory on Colossus. These should be part of the automatic pentaho deployment. We need to source them to our mysql database, something like
 
 pentaho% cd ~/sensai
 pentaho% mysql -u root -p < *.sql
 password: <mysql root password>
-
-* Configure Repository
 
 * Glassfish Setup Modifications
 

@@ -40,7 +40,7 @@ These files are available at the time this is written at:
 1. J2EE Deployments http://downloads.sourceforge.net/pentaho/pentaho_j2ee_deployments-1.6.0.GA.863-a.zip
 
 The sample data zip contains the initial contents of the pentaho database.
-The biserver is the main thing we are interested in.
+The j2ee-deployments (biserver) is the main thing we are interested in.
 
 ### Initialize Repository
 

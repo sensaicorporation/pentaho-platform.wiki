@@ -4,7 +4,7 @@ The above instructions are for the paid-for pentaho that comes with an installat
 
 So we ignore the wizard-based alternatives and start at the section "Install with your own BA Repository". It has subsections, discussed below:
 
-* Prepare Environment
+## Prepare Environment
 
 Create linux login for user "pentaho". Setup whatever we normally do for system accounts.
 

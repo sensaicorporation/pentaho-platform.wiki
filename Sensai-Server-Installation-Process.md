@@ -19,12 +19,16 @@ NOTE: The instructions list the paid-for versions of these files - We need to ig
 1. Mobile Plugin: pentaho-mobile-plugin-5.0.0-dist.zip.
 1. Pentaho Analyzer Pluginpaz-ee-5.0.0-dist.zip.
 
-Instead we need the free versions:
+Instead we need the free "community" versions:
 
 1. pentaho_solutions-1.6.0.GA.863.zip
 1. pentaho_sample_data-1.6.0.GA.863.zip
 1. biserver-manual-ce-5.4.0.1-130.zip
 
+Note that "manual" here refers to "manual install" rather than any documentation. :-)
+
+The sanple data zip contains the initial contents of the pentaho database.
+The biserver is the main thing we are interested in.
 
 * Initialize Repository
 
